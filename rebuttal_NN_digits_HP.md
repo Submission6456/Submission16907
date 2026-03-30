@@ -34,7 +34,7 @@
 ## Unlearning Methods
 
 | Method | Unlearning LR | Decay | Timing | κ_dp | alpha |
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 | VRU | 0.1 | 0.7 | empirical | - |
 | Fine-Tune (NFT) | 2e-3 | 0.7 | - |
 | NegGrad+ | 2e-3 | 0.7 | 0.01 |
