@@ -35,7 +35,7 @@
 
 | Method | Unlearning LR | Decay | alpha |
 |---|---|---|---|
-| VRU | 0.1 | 0.7 | empirical | - |
+| VRU | 0.1 | 0.7 | - |
 | Fine-Tune (NFT) | 2e-3 | 0.7 | - |
 | NegGrad+ | 2e-3 | 0.7 | 0.01 |
 | SCRUB | 1e-3 | 0.7 | 0.01 |
